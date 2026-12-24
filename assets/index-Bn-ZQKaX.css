@@ -1,0 +1,121 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* 테두리 겹침 제거 */
+  border-spacing: 0;
+  text-align: center;        /* 모든 글자 가운데 정렬 */
+}
+
+/* 제목 줄(thead) 아래 진한 검은색 선 */
+thead tr {
+  border-bottom: 2px solid #000;
+}
+
+/* 모든 셀(th, td)의 여백 및 일반 행 아래 옅은 회색 선 */
+th, td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+
+
+a {color: #000; text-decoration: none; outline: none} a:hover, a:active {text-decoration: none; color:#000; background-color:#fff;}
+
+
+
+.clearfix:before, .clearfix:after {
+    display: block;
+    content: '';
+    line-height: 0;
+}
+
+.clearfix:after {
+    clear:both;
+}
+
+.nav ul li {
+    float: left;
+}
+
+.nav ul li {
+    padding: 20px;
+}
+
+
+.main {
+    background-image: url(/shop/assets/top01-Brkjfslb.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 300px;
+    width: 100%;
+}
+
+
+.prd_wrap {
+    margin-top: 20px;
+}
+.prd_wrap > ul > li {
+    width: 200px;
+    float: left;
+    margin-left: 20px;
+}
+
+.prd_wrap > ul > li > img {
+    width: 100%;
+}
+
+.tap_wrap > ul > li {
+    float: left;
+    width: 100px;
+    margin-left: 20px;
+    margin-top: 20px;
+    border: 1px solid #000;
+}
+.tap_wrap > ul > li > button {
+    width: 100%;
+}
+
+.tap_wrap > ul > li > button.on {
+    background-color: rgb(45, 179, 51);
+}
